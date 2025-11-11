@@ -1,0 +1,40 @@
+.contact-form {
+    text-align: center;
+    color: #FDF008;
+    background-color: #131126;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: #FDF008;
+    width: 100%;
+    max-width: 800px;
+}
+
+
+.h1 {
+    display: block;
+    font-size: 2em;
+    
+}
+.p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.form-text {
+    padding: 10px;
+    color: #FDF008;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 2px solid #FF0F53;
+    border-top: 2px soild #02080c;
+}
+.moreinfo-text {
+    display: flex;
+    justify-content: left;
+}
