@@ -36,5 +36,8 @@
 }
 .moreinfo-text {
     display: flex;
-    justify-content: left;
+    justify-content: center;
+    align-items: left;
+    
+
 }
